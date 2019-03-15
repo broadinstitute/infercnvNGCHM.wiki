@@ -30,7 +30,11 @@ In order to view the _infercnv.ngchm_ file, the [Standalone NG-CHM Viewer](http:
 * [Standalone NG-CHM Viewer](http://www.ngchm.net/Downloads/ngChmApp.html) Version 2.6.1 
 * R (Tested on R-3.5.1)
 * R libraries required include: 
-    * infercnvNGCHM, NGCHM, tsvio, inferCNV, and RcolorBrewer
+    * infercnvNGCHM
+    * NGCHM
+    * tsvio
+    * inferCNV 
+    * RcolorBrewer
 
 ## Running
 
