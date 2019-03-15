@@ -28,7 +28,7 @@ In order to view the _infercnv.ngchm_ file, the [Standalone NG-CHM Viewer](http:
 * Javascript 1.8, [ShaidyMapGen.jar](http://tcga.ngchm.net/NGCHM/ShaidyMapGen.jar) application
 * [Standalone NG-CHM Viewer](http://www.ngchm.net/Downloads/ngChmApp.html)
 * R (Tested on R-3.5.1)
-* R libraries required include: NGCHM, tsvio, inferCNV, and RcolorBrewer
+* R libraries required include: infercnvNGCHM, NGCHM, tsvio, inferCNV, and RcolorBrewer
 
 ## Running
 
