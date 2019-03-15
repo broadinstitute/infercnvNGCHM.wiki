@@ -11,7 +11,7 @@ NextGenHeatMap is used to create highly interactive heat maps for visualization 
 - [Credit](#credit)
 
 ## Installation
-In order to create the NG-CHM file, the R library **NGCHM** needs to be installed. The **tsvio** package needs to be installed before the NGCHM package. NGCHM can be installed by running the following command from within R:
+In order to create the NG-CHM file, the R library **infercnvNGCHM** along with **NGCHM** needs to be installed. The **tsvio** package should be installed before the NGCHM package. NGCHM can be installed by running the following command from within R:
 
 ```R
 install.packages("devtools")
