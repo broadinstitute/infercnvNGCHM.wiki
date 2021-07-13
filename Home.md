@@ -43,6 +43,7 @@ To create a Next Generation Clustered Heat Map, inferCNV should be ran with the 
 
 ```R
 library(NGCHM)
+library(infercnvNGCHM)
 ngchm(infercnv_obj          = Object created by inferCNV,
        out_dir              = Directory to output the heat map file,
        path_to_shaidyMapGen = Pathway to the java application ShaidyMapGen.jar
